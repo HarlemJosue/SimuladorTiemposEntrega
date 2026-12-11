@@ -1,0 +1,16 @@
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\bin\Debug\net10.0\SimuladorEntregas.exe
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\bin\Debug\net10.0\SimuladorEntregas.deps.json
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\bin\Debug\net10.0\SimuladorEntregas.runtimeconfig.json
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\bin\Debug\net10.0\SimuladorEntregas.runtimeconfig.dev.json
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\bin\Debug\net10.0\SimuladorEntregas.dll
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\bin\Debug\net10.0\SimuladorEntregas.pdb
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\obj\Debug\net10.0\SimuladorEntregas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\obj\Debug\net10.0\SimuladorEntregas.AssemblyInfoInputs.cache
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\obj\Debug\net10.0\SimuladorEntregas.AssemblyInfo.cs
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\obj\Debug\net10.0\SimuladorEntregas.csproj.CoreCompileInputs.cache
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\obj\Debug\net10.0\SimuladorEntregas.dll
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\obj\Debug\net10.0\refint\SimuladorEntregas.dll
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\obj\Debug\net10.0\SimuladorEntregas.pdb
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\obj\Debug\net10.0\SimuladorEntregas.genruntimeconfig.cache
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\obj\Debug\net10.0\ref\SimuladorEntregas.dll
+C:\Users\hcuev\source\proyectos\SimuladorEntregas\SimuladorEntregas\obj\Debug\net10.0\Simulado.7216FB79.Up2Date
